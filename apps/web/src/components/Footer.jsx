@@ -65,11 +65,11 @@ const Footer = () => {
               </div>
               <div className="flex items-start gap-3 text-sm text-primary-foreground/80">
                 <Phone className="w-5 h-5 text-accent shrink-0" />
-                <span>+234 1 234 5678</span>
+                <span>+233 55 980 61 94</span>
               </div>
               <div className="flex items-start gap-3 text-sm text-primary-foreground/80">
                 <MapPin className="w-5 h-5 text-accent shrink-0" />
-                <span>Lagos, Nigeria</span>
+                <span>K160 Colorado St, Ashale Botwe, Accra, Ghana</span>
               </div>
             </div>
           </div>
