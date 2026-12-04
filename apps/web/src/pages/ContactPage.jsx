@@ -229,7 +229,7 @@ const ContactPage = () => {
                         </div>
                         <div>
                           <h3 className="font-semibold mb-1 text-foreground">Phone</h3>
-                          <p className="text-muted-foreground" dir="ltr">+234 1 234 5678</p>
+                          <p className="text-muted-foreground" dir="ltr">+233 55 980 61 94</p>
                         </div>
                       </div>
 
@@ -239,7 +239,7 @@ const ContactPage = () => {
                         </div>
                         <div>
                           <h3 className="font-semibold mb-1 text-foreground">{t('contact.office')}</h3>
-                          <p className="text-muted-foreground">Lagos, Nigeria</p>
+                          <p className="text-muted-foreground">K160 Colorado St, Ashale Botwe, Accra, Ghana</p>
                         </div>
                       </div>
                     </div>
