@@ -229,7 +229,11 @@ const ContactPage = () => {
                         </div>
                         <div>
                           <h3 className="font-semibold mb-1 text-foreground">Phone</h3>
+<<<<<<< Updated upstream
                           <p className="text-muted-foreground" dir="ltr">+233 55 980 61 94</p>
+=======
+                          <p className="text-muted-foreground" dir="ltr">+233 559 806 194</p>
+>>>>>>> Stashed changes
                         </div>
                       </div>
 
